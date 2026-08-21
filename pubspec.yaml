@@ -1,0 +1,15 @@
+name: spatial_3d_audio_synthesizer_dart_cloud_v2026_b56
+description: Spatial 3D Ambisonic Audio Streamer & WebAudio Synthesizer powered by Dart 3.4 / Shelf & Docker Cloud-Native Rest Microservice
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
